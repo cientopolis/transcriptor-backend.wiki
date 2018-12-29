@@ -101,4 +101,5 @@ $ sudo systemctl stop apache2
 #### Ingresamos al sitio por el puerto :8080
 
 ### Mas Información
-https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/ownserver/apache/oss/bionic/deploy_app.html
+[Deploying a Ruby app on a Linux/Unix production server](https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/ownserver/apache/oss/bionic/deploy_app.html)
+
