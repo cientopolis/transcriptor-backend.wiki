@@ -93,6 +93,11 @@ Listen 8080
 en este caso estamos configurando para que apache escuche en el puerto 8080, esto lo tenemos que hacer para que el frontend pueda convivir en el mismo servidor.
 Hay que seguir investigando como hacer para que podamos utilizar el mismo puerto, tal vez con mod_proxy o mod_redirect.
 
+Creamos un link simbólico a la configuración del sitio.
+```
+sudo ln -s /etc/apache2/sites-available/transcriptor.conf /etc/apache2/sites-available /etc/apache2/sites-enabled
+```
+
 Reiniciamos el servicio apache2
 ```
 $ sudo systemctl stop apache2
@@ -100,6 +105,9 @@ $ sudo systemctl stop apache2
 
 #### Ingresamos al sitio por el puerto :8080
 
-### Mas Información
-[Deploying a Ruby app on a Linux/Unix production server](https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/ownserver/apache/oss/bionic/deploy_app.html)
+### Proximos pasos
+- Instalar transcriptor-web en ambientes productivos ([guía](https://github.com/cientopolis/transcriptor-web/wiki/Despliegue-en-Ambientes-Productivos))
+
+### Más Información
+- [Deploying a Ruby app on a Linux/Unix production server](https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/ownserver/apache/oss/bionic/deploy_app.html)
 
