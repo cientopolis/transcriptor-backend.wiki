@@ -6,6 +6,7 @@ ruby v2.3.4 rvm install ruby-2.3.4
 ```
 - Apache 2+
 - Phusion Passenger mod
+- MySql
 
 En esta guia vamos a colocar el codigo en `/var/www/html`
 
