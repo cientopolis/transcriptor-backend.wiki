@@ -105,7 +105,7 @@ sudo ln -s /etc/apache2/sites-available/transcriptor.conf /etc/apache2/sites-ava
 
 Reiniciamos el servicio apache2
 ```
-$ sudo systemctl stop apache2
+$ sudo systemctl restart apache2
 ```
 
 #### Ingresamos al sitio por el puerto :8080
