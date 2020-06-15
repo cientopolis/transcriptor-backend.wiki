@@ -1,8 +1,8 @@
 ### Requerimientos
 - RVM (Ruby Version Manager)
 ```
-#Instalar Ruby 2.3.4
-ruby v2.3.4 rvm install ruby-2.3.4
+#Instalar Ruby 2.4.10
+rvm install ruby-2.4.10
 ```
 - Apache 2+
 - Phusion Passenger mod
