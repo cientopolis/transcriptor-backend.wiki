@@ -7,6 +7,7 @@ rvm install ruby-2.4.10
 - Apache 2+
 - Phusion Passenger mod
 - MySQL
+- Openlink Virtuoso 7+
 
 En esta guia vamos a colocar el codigo en `/var/www/html`
 
@@ -40,6 +41,15 @@ En la configuracion de metagame podemos usar el ambiente de prueba que tenemos m
 METAGAME_PROJECT_NAME: "cientopolis"
 METAGAME_URL: "https://metagame-api.herokuapp.com"
 METAGAME_TOKEN: "14a3685d8a4443eb8a6136a38e76a7e7" 
+```
+
+En el apartado de Datos Semanticos hay que configurar la conexión al servicio de Virtuoso
+```
+SEMANTIC_CONNECTOR: "virtuoso"
+VIRTUOSO_HOST: "127.0.0.1"
+VIRTUOSO_GRAPH: "http://transcriptor.com"
+VIRTUOSO_USER: "demo"
+VIRTUOSO_PASSWORD: "transcriptor"
 ```
 
 En el archivo de configuracion del ambiente de produccion se pueden setear configuraciones del dominio del sitio, algunas claves de interes
