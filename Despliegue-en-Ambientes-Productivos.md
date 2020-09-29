@@ -7,7 +7,7 @@ rvm install ruby-2.4.10
 - Apache 2+
 - Phusion Passenger mod
 - MySQL
-- Openlink Virtuoso 7+
+- Openlink Virtuoso 7+ (en el [readme.md](https://github.com/openlink/virtuoso-opensource/tree/stable/7) del proyecto están los pasos para compilar dicha versión)
 
 En esta guia vamos a colocar el codigo en `/var/www/html`
 
